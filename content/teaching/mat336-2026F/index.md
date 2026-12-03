@@ -38,6 +38,7 @@ For AI usage in homework, see [AI usage in homework]({{< relref "ai-usage" >}}).
 | [HW5](./hw5.pdf) | 11/3     |
 | [HW6](./hw6.pdf) | 11/24    |
 | [HW7](./hw7.pdf) | 12/1     |
+| [HW8](./hw8.pdf) | 12/15    |
 
 
 ## Grading scheme {#grading-scheme}
