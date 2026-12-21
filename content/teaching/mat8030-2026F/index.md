@@ -15,7 +15,7 @@ draft = false
 
 ## Lecture note {#lecture-note}
 
-[lecture note](../notes/adv-prob-note.pdf) (last update: Dec 15, 2026)
+[lecture note](../notes/adv-prob-note.pdf) (last update: Dec 21, 2026)
 
 
 ## references {#references}
